@@ -40,11 +40,18 @@ OTP-Manager is a secure, easy-to-use tool designed to manage one-time passwords 
 
 ## How to Configure OTP-Manager
 
-1. Open the configuration file `config.py` located in the project directory.
+1. Open the configuration file `config.ini` located in the project directory.
 2. Update the following settings:
-    - `SECRET_KEY`: A random string for Flask session management.
-    - `DATABASE_URI`: URI for the database connection.
-    - `PORT`: The port number on which the application will run (default is 5002).
+
+    ```ini
+    [server]
+    port = 5002
+    secret_key = your-secret-key
+
+    [database]
+    path = instance/otp.db
+    ```
+
 3. Save the changes and restart the application.
 
 ## How to Use OTP-Manager
@@ -67,7 +74,7 @@ OTP-Manager is a secure, easy-to-use tool designed to manage one-time passwords 
 
 1. **Application not starting**:
     - Ensure all dependencies are installed.
-    - Check the configuration settings in `config.py`.
+    - Check the configuration settings in `config.ini`.
 
 2. **OTP not generating**:
     - Verify the secret key.
