@@ -1,1 +1,1 @@
-![OTP-Manager Logo](https://github.com/Migrim/OTP-Manager/raw/main/static/favicon.ico)
+![OTP-Manager Logo](https://raw.githubusercontent.com/Migrim/OTP-Manager/main/Static/favicon.ico)
