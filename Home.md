@@ -25,11 +25,11 @@ OTP-Manager is a secure, easy-to-use tool designed to generate and manage one-ti
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-repo/otp-manager.git
+    git clone https://github.com/Migrim/OTP-Manager.git
     ```
 2. Navigate to the project directory:
     ```bash
-    cd otp-manager
+    cd OTP-Manager
     ```
 3. Install the required dependencies:
     ```bash
@@ -89,5 +89,3 @@ Yes, OTP-Manager can be accessed from multiple devices. Ensure each device is co
 To reset your password, click on the "Forgot Password" link on the login page and follow the instructions.
 
 ---
-
-For more detailed information and advanced configurations, please refer to the [official documentation](https://github.com/your-repo/otp-manager/wiki).
