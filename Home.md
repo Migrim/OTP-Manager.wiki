@@ -44,17 +44,22 @@ OTP-Manager is a secure, easy-to-use tool designed to manage one-time passwords 
 2. Update the following settings:
     - `SECRET_KEY`: A random string for Flask session management.
     - `DATABASE_URI`: URI for the database connection.
+    - `PORT`: The port number on which the application will run (default is 5002).
 3. Save the changes and restart the application.
 
 ## How to Use OTP-Manager
 
-1. Open your web browser and navigate to `http://localhost:5000`.
-2. Register a new account or log in with your existing credentials.
-3. To add a new OTP entry:
-    - Click on "Add New OTP".
-    - Enter the service name and the secret key.
+1. Open your web browser and navigate to `http://localhost:5002` (or the port you set in the config).
+2. Log in with the pre-configured admin credentials:
+    - Username: `admin`
+    - Password: `1234`
+3. Change the admin password and create a new user for yourself. Note that new users can only be created by the "admin" user.
+4. To add a new OTP entry:
+    - Click on "Add".
+    - Enter the service name (must be at least 4 letters), the secret key, and optionally an email.
+    - Choose a company. If no company exists, you need to create one first under `Management > Company Settings`.
     - Click "Save".
-4. To view the OTP for a service, navigate to the service entry and the OTP will be displayed.
+5. To view the OTP for a service, navigate to the service entry and the OTP will be displayed.
 
 ## Troubleshooting
 
