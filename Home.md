@@ -7,11 +7,10 @@
 - [How to Configure OTP-Manager](#how-to-configure-otp-manager)
 - [How to Use OTP-Manager](#how-to-use-otp-manager)
 - [Troubleshooting](#troubleshooting)
-- [FAQ](#faq)
 
 ## What is OTP-Manager?
 
-OTP-Manager is a secure, easy-to-use tool designed to generate and manage one-time passwords (OTP) for various applications. It supports TOTP (Time-based One-Time Password) and is built to integrate seamlessly with various authentication systems.
+OTP-Manager is a secure, easy-to-use tool designed to manage one-time passwords (OTP) for various applications. It supports TOTP (Time-based One-Time Password) and is built to integrate seamlessly with various authentication systems.
 
 ## How to Install OTP-Manager
 
@@ -19,7 +18,6 @@ OTP-Manager is a secure, easy-to-use tool designed to generate and manage one-ti
 
 - Python 3.6 or higher
 - Flask
-- Micropython (if applicable)
 
 ### Steps
 
