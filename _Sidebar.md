@@ -1,0 +1,1 @@
+![OTP-Manager Logo](https://github.com/Migrim/OTP-Manager/raw/main/static/favicon.ico)
